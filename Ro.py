@@ -1,0 +1,10 @@
+a= int(input('enter no1:'))
+b= int(input('enter no1:'))
+
+print(a > b)
+print(a >= b)
+print(a < b)
+print(a < b)
+print(a <= b)
+print(b == a)
+print(b != a)
